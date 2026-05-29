@@ -3,7 +3,6 @@
 
 Email Me 👉 ✉️ **magarsurendra81@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🌱 **I’m currently learning:** Next.js 
 - 📫 **How to reach me:** magarsurendra81@gmail.com
 
 ## 🌐 Socials:
