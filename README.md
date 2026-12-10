@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Surendra Bhujel
-**A passionate Full Stack Developer **
+**A passionate Backend Developer **
 
 Email Me 👉 ✉️ **magarsurendra81@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
